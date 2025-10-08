@@ -1,0 +1,92 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+    color: #000000;
+    border:1px solid #000000;
+}
+
+.contenedor {
+    background-color: #fff;
+    padding: 10px 0;
+    border-bottom: 1px solid #ccc;
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between; /* Alineación del logo y el menú */
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo-title {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 25px;
+    font-weight: bold;
+    line-height: 1.2;
+    margin: 0;
+    margin-right: 50px;
+}
+
+.main-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 20px; /* Espacio entre los ítems del menú */
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #333;
+    font-size: 11px;
+    font-weight: bold;
+    white-space: nowrap; /* Evita que el texto del menú se rompa */
+}
+/* Contenedor Principal */
+.content-wrapper {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+/* Contenedor con borde para la lista de películas */
+.movie-list-container {
+    background-color: #fff;
+    border: 1px solid #000; /* Borde negro visible */
+    padding: 30px;
+}
+
+#logo {
+    width: 150px;
+    height: 70px;
+}
+/* Estilos de las secciones de trilogías */
+.trilogy-section {
+    margin-bottom: 25px;
+}
+
+.trilogy-section h2 {
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 10px;
+    /* Color de los títulos de trilogía */
+    color: #007bff; /* Un azul genérico para simular el color en la imagen */
+}
+
+/* Listas ordenadas de películas */
+.trilogy-section ol {
+    padding-left: 20px;
+    margin: 0;
+    font-size: 14px;
+}
+
+.trilogy-section ol li {
+    margin-bottom: 5px;
+}
+
+/* Ajuste del color de los títulos para que parezcan enlaces */
+#precuelas h2 { color: blue; }
+#originales h2 { color: blue; }
+#secuelas h2 { color: blue; }
